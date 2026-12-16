@@ -52,7 +52,7 @@ node gives us that hard edge that is a core part of the toon shader aestetic.
 
 The remapping works because adding 1 makes sure that nothing is at 0, and then dividing my 2 smooths things out.
 
-Final Notes:
+**Final Notes:**
 
 All model and textures were made by me during exam time
 
