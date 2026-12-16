@@ -39,6 +39,8 @@ The specular and rim lighting are the same as the hologram
 
 This shader is applied to the tank and bridge
 
+<img width="512" height="512" alt="Lighting Diagram" src="https://github.com/user-attachments/assets/ee31e360-4007-4af7-a4ac-1a4b5997d6d4" />
+
 **#4 Toon shader**
 
 <img width="1632" height="752" alt="image" src="https://github.com/user-attachments/assets/8b63c6ab-c245-4488-ac00-ccd783deeb26" />
