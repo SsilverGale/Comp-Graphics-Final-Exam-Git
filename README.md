@@ -6,7 +6,7 @@ Probably the most simplictic of my shaders, this can be broken down into 2 parts
 We take out the y compeneted in order to add noise so that the water does not move uniformily. On to of that, I also add scrolling to said noise in order
 to make it look like the water is shifting. Then for the fragment part of this I just went super simple and added a tiling textur that scrolls.
 
-#2 Hologram/Fire
+**#2 Hologram/Fire**
 
 <img width="1721" height="912" alt="image" src="https://github.com/user-attachments/assets/137d26e3-4527-40a7-855a-d587e9fbd2e4" />
 
@@ -24,7 +24,7 @@ Finally we have our rimlight so that the hologram has an outline. Fresnel effect
 
 We have our finall little spagetti sections which is basically just combining all the colors and alphas in order to give us our final look
 
-#3 Custom Lighting
+**#3 Custom Lighting**
 
 <img width="1335" height="842" alt="image" src="https://github.com/user-attachments/assets/edd23f13-1988-4260-a988-9d4a0ed3e103" />
 
@@ -39,7 +39,7 @@ The specular and rim lighting are the same as the hologram
 
 This shader is applied to the tank and bridge
 
-#4 Toon shader
+**#4 Toon shader**
 
 <img width="1632" height="752" alt="image" src="https://github.com/user-attachments/assets/8b63c6ab-c245-4488-ac00-ccd783deeb26" />
 
